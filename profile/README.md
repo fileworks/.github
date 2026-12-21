@@ -19,3 +19,13 @@ READMEs explain the supported routes and any authentication requirements.
 
 These projects were developed AI-first. Contributions, verification commands and
 private vulnerability reporting are documented in each repository.
+
+## Repository health
+
+Select a badge to inspect the latest checks on `main`.
+
+| Repository | Purpose | Main branch |
+| --- | --- | --- |
+| [media-sorter](https://github.com/fileworks/media-sorter) | Desktop photo and video organization | [![media-sorter checks](https://github.com/fileworks/media-sorter/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/fileworks/media-sorter/actions/workflows/ci.yml?query=branch%3Amain) |
+| [unpacksort](https://github.com/fileworks/unpacksort) | Mail and archive recovery | [![unpacksort checks](https://github.com/fileworks/unpacksort/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/fileworks/unpacksort/actions/workflows/quality.yml?query=branch%3Amain) |
+| [.github](https://github.com/fileworks/.github) | Public organization profile | [![.github checks](https://github.com/fileworks/.github/actions/workflows/docs.yml/badge.svg?branch=main)](https://github.com/fileworks/.github/actions/workflows/docs.yml?query=branch%3Amain) |
