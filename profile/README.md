@@ -2,13 +2,13 @@
 
 Organize photos and videos or recover files from mailboxes and archives. Both tools work locally. Review changes before applying them and keep independent backups.
 
-## MediaSorter
+## <img src="https://raw.githubusercontent.com/fileworks/media-sorter/main/.github/icon.svg" alt="" width="28" height="28" align="top"> MediaSorter
 
 Sort photos and videos, review duplicates and optionally tag media with local AI. The desktop installers include the runtime and media tools.
 
 **[Download for macOS or Windows](https://github.com/fileworks/media-sorter/releases/latest)** &middot; [Installation, checksums and signing](https://github.com/fileworks/media-sorter#install) &middot; [Quick start](https://github.com/fileworks/media-sorter#quick-start)
 
-## UnpackSort
+## <img src="https://raw.githubusercontent.com/fileworks/unpacksort/main/.github/icon.svg" alt="" width="28" height="28" align="top"> UnpackSort
 
 Recover files from mailboxes, folders and nested archives. UnpackSort groups files by type, removes exact duplicates and records where each file came from.
 
